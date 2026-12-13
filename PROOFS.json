@@ -1,0 +1,304 @@
+{
+  "network": "StudioNet",
+  "source_commit": "5860bbf65d9d17082cc8c4039c954c750b364071",
+  "transactions": [
+    {
+      "step": "deploy",
+      "signer": "0xB0E592e7943bE40e28952996F7F39293aC0c56aE",
+      "nonce": "0x0",
+      "functionName": "deploy",
+      "args": [],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0xf32e0f66b21be187789a32732b6f6409bec7d8ef36319a27ece941189b6d523b",
+      "receipt": {
+        "hash": "0xf32e0f66b21be187789a32732b6f6409bec7d8ef36319a27ece941189b6d523b",
+        "address": "0x3eb70186D2f829E448C97B14496d5DE3C9940e0c",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "covered",
+      "signer": "0xB0E592e7943bE40e28952996F7F39293aC0c56aE",
+      "nonce": "0x1",
+      "functionName": "compile_scene",
+      "args": [
+        "Al1ranger/layered-occlusion-map/5860bbf65d9d17082cc8c4039c954c750b364071/fixtures/screen-down.json",
+        "aba301e23cee9b32af332405a88230cdb78246d9ab9a85944dfa27e4488fac72"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x5d5e092e5b66ed386fd848962859b882788b8f53a1f3d49bf089039392862655",
+      "receipt": {
+        "hash": "0x5d5e092e5b66ed386fd848962859b882788b8f53a1f3d49bf089039392862655",
+        "address": "0x3eb70186D2f829E448C97B14496d5DE3C9940e0c",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "exposed",
+      "signer": "0xB0E592e7943bE40e28952996F7F39293aC0c56aE",
+      "nonce": "0x2",
+      "functionName": "compile_scene",
+      "args": [
+        "Al1ranger/layered-occlusion-map/5860bbf65d9d17082cc8c4039c954c750b364071/fixtures/screen-up.json",
+        "38e3f3aeb0c8daadfd2734a7fa3c724c382ca9f8c960300baa2fce742ce60147"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0xf00f116235467b41fa5307f60733750fd50dfeac126691546ca75ecd21dc4f79",
+      "receipt": {
+        "hash": "0xf00f116235467b41fa5307f60733750fd50dfeac126691546ca75ecd21dc4f79",
+        "address": "0x3eb70186D2f829E448C97B14496d5DE3C9940e0c",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    }
+  ],
+  "test_faucets": [
+    {
+      "address": "0xB0E592e7943bE40e28952996F7F39293aC0c56aE",
+      "verified_balance_wei": "10000000000000000"
+    }
+  ],
+  "address": "0x3eb70186D2f829E448C97B14496d5DE3C9940e0c",
+  "source": {
+    "address": "0x3eb70186D2f829E448C97B14496d5DE3C9940e0c",
+    "source_match": true,
+    "sha256": "d49cb658623e5c53e525d33863cc3b5d1be0da1e2967ccde2487c79116c439e7"
+  },
+  "scenes": {
+    "covered": {
+      "scene": {
+        "diagram": [
+          [
+            0,
+            1,
+            [
+              "rising"
+            ],
+            [
+              "rising"
+            ]
+          ],
+          [
+            2,
+            1,
+            [
+              "screen"
+            ],
+            [
+              "screen"
+            ]
+          ],
+          [
+            4,
+            1,
+            [
+              "screen"
+            ],
+            [
+              "descending"
+            ]
+          ],
+          [
+            6,
+            1,
+            [
+              "descending"
+            ],
+            []
+          ],
+          [
+            8,
+            1,
+            [
+              "island"
+            ],
+            [
+              "island"
+            ]
+          ],
+          [
+            9,
+            1,
+            [
+              "island"
+            ],
+            []
+          ]
+        ],
+        "segments": [
+          [
+            "background",
+            1,
+            9,
+            5,
+            9
+          ],
+          [
+            "descending",
+            0,
+            7,
+            6,
+            1
+          ],
+          [
+            "island",
+            8,
+            2,
+            9,
+            2
+          ],
+          [
+            "rising",
+            0,
+            0,
+            6,
+            6
+          ],
+          [
+            "screen",
+            2,
+            0,
+            4,
+            0
+          ]
+        ],
+        "sha256": "aba301e23cee9b32af332405a88230cdb78246d9ab9a85944dfa27e4488fac72",
+        "url": "https://raw.githubusercontent.com/Al1ranger/layered-occlusion-map/5860bbf65d9d17082cc8c4039c954c750b364071/fixtures/screen-down.json"
+      },
+      "crossing": {
+        "labels": [
+          "screen"
+        ],
+        "status": "VISIBLE"
+      },
+      "gap": {
+        "labels": [],
+        "status": "CLEAR"
+      }
+    },
+    "exposed": {
+      "scene": {
+        "diagram": [
+          [
+            0,
+            1,
+            [
+              "rising"
+            ],
+            [
+              "rising"
+            ]
+          ],
+          [
+            7,
+            2,
+            [
+              "descending",
+              "rising"
+            ],
+            [
+              "descending"
+            ]
+          ],
+          [
+            6,
+            1,
+            [
+              "descending"
+            ],
+            []
+          ],
+          [
+            8,
+            1,
+            [
+              "island"
+            ],
+            [
+              "island"
+            ]
+          ],
+          [
+            9,
+            1,
+            [
+              "island"
+            ],
+            []
+          ]
+        ],
+        "segments": [
+          [
+            "background",
+            1,
+            9,
+            5,
+            9
+          ],
+          [
+            "descending",
+            0,
+            7,
+            6,
+            1
+          ],
+          [
+            "island",
+            8,
+            2,
+            9,
+            2
+          ],
+          [
+            "rising",
+            0,
+            0,
+            6,
+            6
+          ],
+          [
+            "screen",
+            2,
+            10,
+            4,
+            10
+          ]
+        ],
+        "sha256": "38e3f3aeb0c8daadfd2734a7fa3c724c382ca9f8c960300baa2fce742ce60147",
+        "url": "https://raw.githubusercontent.com/Al1ranger/layered-occlusion-map/5860bbf65d9d17082cc8c4039c954c750b364071/fixtures/screen-up.json"
+      },
+      "crossing": {
+        "labels": [
+          "descending",
+          "rising"
+        ],
+        "status": "VISIBLE"
+      },
+      "gap": {
+        "labels": [],
+        "status": "CLEAR"
+      }
+    }
+  },
+  "verified": true
+}

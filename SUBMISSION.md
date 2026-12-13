@@ -10,4 +10,6 @@ The contract distinguishes visibility at a point from visibility on the open int
 
 The synthetic scenes differ only in screen depth. One renders the screen foremost at `7/2`. The other exposes an exact tie between `descending` and `rising` at the same coordinate, with different segments foremost on either side.
 
-[GitHub](https://github.com/Al1ranger/layered-occlusion-map)
+StudioNet finalized deployment and both scene compilations. Live reads reproduced the full diagrams, the two different readings at `7/2`, and the clear gap at `7`. GenVM lint and four direct tests passed, including substituted-geometry rejection and comparisons with direct interpolation across 64 scenes.
+
+[GitHub](https://github.com/Al1ranger/layered-occlusion-map) · [StudioNet contract](https://explorer-studio.genlayer.com/address/0x3eb70186D2f829E448C97B14496d5DE3C9940e0c) · [Live verification](LIVE_PROOFS.md)

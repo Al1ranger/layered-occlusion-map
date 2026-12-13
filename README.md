@@ -13,3 +13,5 @@ python -m pip install -r requirements-dev.txt
 genvm-lint check contracts/LayeredOcclusionMap.py
 python -m pytest tests -q
 ```
+
+[StudioNet contract](https://explorer-studio.genlayer.com/address/0x3eb70186D2f829E448C97B14496d5DE3C9940e0c) · [Live verification](LIVE_PROOFS.md) · [Submission](SUBMISSION.md)
